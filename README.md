@@ -72,7 +72,7 @@ CMA CGM is a Marseille-headquartered French container shipping, logistics, and p
 
 Everything profiled for CMA CGM is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cma-cgm/](https://apis.io/providers/cma-cgm/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (7)
 
 - [CMA CGM Track and Trace API](https://apis.io/apis/cma-cgm/cma-cgm-track-and-trace-api/) — Public and private REST API exposing CMA CGM, ANL, APL, CNC, and Containerships shipment events aligned with the DCSA Track & Trace v2.2.0 OpenAPI…
 - [CMA CGM Schedules API](https://apis.io/apis/cma-cgm/cma-cgm-schedules-api/) — Vessel schedule and routing API exposing point-to-point sailing solutions, port schedules, and vessel itineraries for the upcoming 12-week horizon across…
@@ -80,10 +80,17 @@ Everything profiled for CMA CGM is published on APIs.io rather than in this repo
 - [CMA CGM Booking Request API](https://apis.io/apis/cma-cgm/cma-cgm-booking-request-api/) — Booking request API allowing shippers, NVOCCs, and freight forwarders to submit, amend, and cancel ocean bookings against CMA CGM Group services directly…
 - [CMA CGM Invoice API](https://apis.io/apis/cma-cgm/cma-cgm-invoice-api/) — Invoice API family exposing freight invoices and associated documents programmatically — including a "Copy Invoice PDF" operation that retrieves the…
 - [CEVA Logistics Tracking API](https://apis.io/apis/cma-cgm/ceva-logistics-tracking-api/) — CEVA Logistics — the CMA CGM Group contract logistics, freight forwarding, and ground transportation subsidiary — exposes a separate shipment tracking REST…
+- [CMA CGM API](https://apis.io/apis/cma-cgm/cma-cgm-api/) — CMA CGM API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-08); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [CMA CGM API Rules](https://apis.io/rules/cma-cgm/cma-cgm-rules/)
 
 #### Security (1)
 
